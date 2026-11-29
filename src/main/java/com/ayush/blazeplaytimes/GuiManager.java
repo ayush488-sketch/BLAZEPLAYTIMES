@@ -56,10 +56,10 @@ public class GuiManager {
         Inventory inv = Bukkit.createInventory(new BlazeGuiHolder(GuiType.BALTOP, 1), 36, title);
         fillBorder(inv, Material.BLACK_STAINED_GLASS_PANE);
 
-                List> balances = new ArrayList<>();
+                        ArrayList> balances = new ArrayList();
         for (OfflinePlayer off : Bukkit.getOfflinePlayers()) {
             if (off.getName() != null && plugin.getEconomy() != null && plugin.getEconomy().hasAccount(off)) {
-                balances.add(new AbstractMap.SimpleEntry<>(off, plugin.getEconomy().getBalance(off)));
+                balances.add(new AbstractMap.SimpleEntry(off, plugin.getEconomy().getBalance(off)));
             }
         }
         balances.sort((a, b) -> Double.compare(b.getValue(), a.getValue()));
