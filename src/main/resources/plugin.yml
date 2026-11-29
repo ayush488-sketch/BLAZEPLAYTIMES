@@ -1,0 +1,23 @@
+name: BLAZEPLAYTIMES
+version: 1.0.0
+main: com.ayush.blazeplaytimes.BlazePlaytimes
+api-version: '1.21'
+author: ayush488
+depend: [Vault]
+softdepend: [Essentials, LuckPerms, TAB, PlaceholderAPI, BLAZESHARD, BLAZESHARDS]
+
+commands:
+  playtime:
+    description: Check playtime, top 10 playtime, or playtime rewards
+    usage: /playtime [top|stop|rewards|player]
+    aliases: [pt]
+  baltop:
+    description: View top 10 richest players 2D GUI
+    usage: /baltop
+  stats:
+    description: View player stats 2D GUI
+    usage: /stats [player]
+  settings:
+    description: Open player settings 2D GUI
+    usage: /settings
+    
