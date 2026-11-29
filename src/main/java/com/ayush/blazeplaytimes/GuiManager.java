@@ -56,18 +56,25 @@ public class GuiManager {
         Inventory inv = Bukkit.createInventory(new BlazeGuiHolder(GuiType.BALTOP, 1), 36, title);
         fillBorder(inv, Material.BLACK_STAINED_GLASS_PANE);
 
-                        ArrayList> balances = new ArrayList();
+                                Map<String, Double> balMap = new HashMap<>();
+        Map<String, OfflinePlayer> playerMap = new HashMap<>();
         for (OfflinePlayer off : Bukkit.getOfflinePlayers()) {
             if (off.getName() != null && plugin.getEconomy() != null && plugin.getEconomy().hasAccount(off)) {
-                balances.add(new AbstractMap.SimpleEntry(off, plugin.getEconomy().getBalance(off)));
+                balMap.put(off.getName(), plugin.getEconomy().getBalance(off));
+                playerMap.put(off.getName(), off);
             }
         }
-        balances.sort((a, b) -> Double.compare(b.getValue(), a.getValue()));
+        String[] topNames = balMap.entrySet().stream()
+                .sorted((a, b) -> Double.compare(b.getValue(), a.getValue()))
+                .limit(10)
+                .map(Map.Entry::getKey)
+                .toArray(String[]::new);
 
         int[] slots = {11, 12, 13, 14, 15, 20, 21, 22, 23, 24};
-        for (int i = 0; i < Math.min(10, balances.size()); i++) {
-            OfflinePlayer target = balances.get(i).getKey();
-            double bal = balances.get(i).getValue();
+        for (int i = 0; i < topNames.length; i++) {
+            OfflinePlayer target = playerMap.get(topNames[i]);
+            double bal = balMap.get(topNames[i]);
+            
             
 
             ItemStack head = new ItemStack(Material.PLAYER_HEAD);
