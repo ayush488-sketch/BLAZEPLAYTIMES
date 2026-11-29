@@ -12,7 +12,13 @@ import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.meta.ItemMeta;
 import org.bukkit.inventory.meta.SkullMeta;
 
-import java.util.*;
+import java.util.AbstractMap;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
+import java.util.Map;
+import java.util.UUID;
 
 public class GuiManager {
 
@@ -52,7 +58,7 @@ public class GuiManager {
 
         List> balances = new ArrayList<>();
         for (OfflinePlayer off : Bukkit.getOfflinePlayers()) {
-            if (off.getName() != null && plugin.getEconomy().hasAccount(off)) {
+            if (off.getName() != null && plugin.getEconomy() != null && plugin.getEconomy().hasAccount(off)) {
                 balances.add(new AbstractMap.SimpleEntry<>(off, plugin.getEconomy().getBalance(off)));
             }
         }
@@ -99,7 +105,9 @@ public class GuiManager {
         }
         inv.setItem(13, head);
 
-        double money = plugin.getEconomy().hasAccount(target) ? plugin.getEconomy().getBalance(target) : 0.0;
+        double money = (plugin.getEconomy() != null && plugin.getEconomy().hasAccount(target))
+                ? plugin.getEconomy().getBalance(target)
+                : 0.0;
         int kills = target.getStatistic(Statistic.PLAYER_KILLS);
         int deaths = target.getStatistic(Statistic.DEATHS);
         String pt = playtimeManager.formatDuration(playtimeManager.getSeconds(target.getUniqueId()));
@@ -280,5 +288,5 @@ public class GuiManager {
         }
         return item;
     }
-          }
-                    
+            }
+                                                 
