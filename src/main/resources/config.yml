@@ -1,0 +1,79 @@
+prefix: "&6&lBLAZE&e&lPLAYTIMES &8» &r"
+
+# Playtime counts even when standing still in AFK Arena!
+count-afk-playtime: true
+
+# Command executed from console to give shards
+shards-give-command: "shards give %player% %amount%"
+
+gui:
+  baltop-title: "&8&lTOP 10 RICHEST PLAYERS"
+  stats-title: "&8&lSTATS: &6%player%"
+  settings-title: "&8&lPLAYER SETTINGS"
+  rewards-title: "&8&lPLAYTIME REWARDS &7(Page %page%/3)"
+
+# Balanced Playtime Reward Levels (57 Levels: 1h to 500h)
+# Economy-friendly scaling: 1h = 1k, 2h = 2k, 4h = 4k ... up to 500h = 500k!
+levels:
+  1: { hours: 1, money: 1000, xp-levels: 5, shards: 5 }
+  2: { hours: 2, money: 2000, xp-levels: 10, shards: 10 }
+  3: { hours: 4, money: 4000, xp-levels: 15, shards: 10 }
+  4: { hours: 6, money: 6000, xp-levels: 18, shards: 12 }
+  5: { hours: 8, money: 8000, xp-levels: 20, shards: 15 }
+  6: { hours: 12, money: 12000, xp-levels: 25, shards: 20 }
+  7: { hours: 16, money: 16000, xp-levels: 30, shards: 25 }
+  8: { hours: 20, money: 20000, xp-levels: 35, shards: 30 }
+  9: { hours: 24, money: 24000, xp-levels: 40, shards: 35 }
+  10: { hours: 28, money: 28000, xp-levels: 42, shards: 40 }
+  11: { hours: 32, money: 32000, xp-levels: 45, shards: 45 }
+  12: { hours: 36, money: 36000, xp-levels: 48, shards: 50 }
+  13: { hours: 40, money: 40000, xp-levels: 50, shards: 55 }
+  14: { hours: 45, money: 45000, xp-levels: 55, shards: 60 }
+  15: { hours: 50, money: 50000, xp-levels: 60, shards: 65 }
+  16: { hours: 55, money: 55000, xp-levels: 65, shards: 70 }
+  17: { hours: 60, money: 60000, xp-levels: 70, shards: 75 }
+  18: { hours: 65, money: 65000, xp-levels: 72, shards: 80 }
+  19: { hours: 70, money: 70000, xp-levels: 75, shards: 85 }
+  20: { hours: 75, money: 75000, xp-levels: 78, shards: 90 }
+  21: { hours: 80, money: 80000, xp-levels: 80, shards: 95 }
+  22: { hours: 85, money: 85000, xp-levels: 85, shards: 100 }
+  23: { hours: 90, money: 90000, xp-levels: 90, shards: 105 }
+  24: { hours: 95, money: 95000, xp-levels: 95, shards: 110 }
+  25: { hours: 100, money: 100000, xp-levels: 100, shards: 120 }
+  26: { hours: 105, money: 105000, xp-levels: 105, shards: 125 }
+  27: { hours: 110, money: 110000, xp-levels: 110, shards: 130 }
+  28: { hours: 115, money: 115000, xp-levels: 115, shards: 135 }
+  29: { hours: 120, money: 120000, xp-levels: 120, shards: 140 }
+  30: { hours: 130, money: 130000, xp-levels: 125, shards: 150 }
+  31: { hours: 140, money: 140000, xp-levels: 130, shards: 160 }
+  32: { hours: 150, money: 150000, xp-levels: 135, shards: 170 }
+  33: { hours: 160, money: 160000, xp-levels: 140, shards: 180 }
+  34: { hours: 170, money: 170000, xp-levels: 145, shards: 190 }
+  35: { hours: 180, money: 180000, xp-levels: 150, shards: 200 }
+  36: { hours: 190, money: 190000, xp-levels: 155, shards: 210 }
+  37: { hours: 200, money: 200000, xp-levels: 160, shards: 220 }
+  38: { hours: 210, money: 210000, xp-levels: 165, shards: 230 }
+  39: { hours: 220, money: 220000, xp-levels: 170, shards: 240 }
+  40: { hours: 230, money: 230000, xp-levels: 175, shards: 250 }
+  41: { hours: 240, money: 240000, xp-levels: 180, shards: 260 }
+  42: { hours: 250, money: 250000, xp-levels: 185, shards: 270 }
+  43: { hours: 260, money: 260000, xp-levels: 190, shards: 280 }
+  44: { hours: 275, money: 275000, xp-levels: 195, shards: 295 }
+  45: { hours: 290, money: 290000, xp-levels: 200, shards: 310 }
+  46: { hours: 305, money: 305000, xp-levels: 210, shards: 325 }
+  47: { hours: 320, money: 320000, xp-levels: 220, shards: 340 }
+  48: { hours: 335, money: 335000, xp-levels: 230, shards: 355 }
+  49: { hours: 350, money: 350000, xp-levels: 240, shards: 370 }
+  50: { hours: 365, money: 365000, xp-levels: 250, shards: 385 }
+  51: { hours: 380, money: 380000, xp-levels: 260, shards: 400 }
+  52: { hours: 400, money: 400000, xp-levels: 265, shards: 415 }
+  53: { hours: 420, money: 420000, xp-levels: 270, shards: 430 }
+  54: { hours: 440, money: 440000, xp-levels: 280, shards: 450 }
+  55: { hours: 460, money: 460000, xp-levels: 285, shards: 465 }
+  56: { hours: 480, money: 480000, xp-levels: 290, shards: 480 }
+  57: { hours: 500, money: 500000, xp-levels: 300, shards: 500 }
+
+settings:
+  tab-enable-command: "tab scoreboard show %player%"
+  tab-disable-command: "tab scoreboard hide %player%"
+  
